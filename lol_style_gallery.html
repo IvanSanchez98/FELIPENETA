@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Escapista</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: url('https://images.alphacoders.com/132/1325265.jpeg') no-repeat center center fixed;
+      background-size: cover;
+      font-family: 'Cinzel', serif;
+      color: #e0c36c;
+      text-align: center;
+      cursor: url('https://cur.cursors-4u.net/games/gam-13/gam1281.cur'), auto;
+    }
+
+    h1 {
+      font-size: 3em;
+      text-shadow: 2px 2px 10px #000;
+      margin-top: 40px;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      margin-top: 80px;
+      flex-wrap: wrap;
+    }
+
+    .champion {
+      background-color: rgba(0, 0, 0, 0.6);
+      border: 3px solid #bfa14a;
+      border-radius: 10px;
+      width: 180px;
+      height: 180px;
+      overflow: hidden;
+      box-shadow: 0 0 20px #000;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .champion:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 40px #bfa14a;
+    }
+
+    .champion img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .label {
+      margin-top: 10px;
+      font-size: 1.3em;
+      text-shadow: 2px 2px 8px #000;
+    }
+
+    audio {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>El Escapista</h1>
+  <audio autoplay loop>
+    <source src="https://files.catbox.moe/qyb9c9.mp3" type="audio/mpeg">
+    Tu navegador no soporta el elemento de audio.
+  </audio>
+  <div class="container">
+    <div class="champion">
+      <img src="img1.jpg" alt="El escapista 1">
+    </div>
+    <div class="champion">
+      <img src="img2.jpg" alt="El escapista 2">
+    </div>
+    <div class="champion">
+      <img src="img3.jpg" alt="El escapista 3">
+    </div>
+    <div class="champion">
+      <img src="img4.jpg" alt="El escapista 4">
+    </div>
+    <div class="champion">
+      <img src="img5.jpg" alt="El escapista 5">
+    </div>
+  </div>
+  <div class="container">
+    <div class="label">El escapista</div>
+    <div class="label">El escapista</div>
+    <div class="label">El escapista</div>
+    <div class="label">El escapista</div>
+    <div class="label">El escapista</div>
+  </div>
+</body>
+</html>
